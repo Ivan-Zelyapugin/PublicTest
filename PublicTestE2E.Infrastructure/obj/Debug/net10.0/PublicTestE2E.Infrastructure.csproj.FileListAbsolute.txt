@@ -1,0 +1,11 @@
+D:\work\PublicTestE2E\PublicTestE2E.Infrastructure\bin\Debug\net10.0\PublicTestE2E.Infrastructure.deps.json
+D:\work\PublicTestE2E\PublicTestE2E.Infrastructure\bin\Debug\net10.0\PublicTestE2E.Infrastructure.dll
+D:\work\PublicTestE2E\PublicTestE2E.Infrastructure\bin\Debug\net10.0\PublicTestE2E.Infrastructure.pdb
+D:\work\PublicTestE2E\PublicTestE2E.Infrastructure\obj\Debug\net10.0\PublicTestE2E.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\work\PublicTestE2E\PublicTestE2E.Infrastructure\obj\Debug\net10.0\PublicTestE2E.Infrastructure.AssemblyInfoInputs.cache
+D:\work\PublicTestE2E\PublicTestE2E.Infrastructure\obj\Debug\net10.0\PublicTestE2E.Infrastructure.AssemblyInfo.cs
+D:\work\PublicTestE2E\PublicTestE2E.Infrastructure\obj\Debug\net10.0\PublicTestE2E.Infrastructure.csproj.CoreCompileInputs.cache
+D:\work\PublicTestE2E\PublicTestE2E.Infrastructure\obj\Debug\net10.0\PublicTestE2E.Infrastructure.dll
+D:\work\PublicTestE2E\PublicTestE2E.Infrastructure\obj\Debug\net10.0\refint\PublicTestE2E.Infrastructure.dll
+D:\work\PublicTestE2E\PublicTestE2E.Infrastructure\obj\Debug\net10.0\PublicTestE2E.Infrastructure.pdb
+D:\work\PublicTestE2E\PublicTestE2E.Infrastructure\obj\Debug\net10.0\ref\PublicTestE2E.Infrastructure.dll

@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="PublicTestE2E.Core/PublicTestE2E.Core.csproj" />
+  <Project Path="PublicTestE2E.E2ETests/PublicTestE2E.E2ETests.csproj" />
+  <Project Path="PublicTestE2E.Infrastructure/PublicTestE2E.Infrastructure.csproj" />
+  <Project Path="PublicTestE2E.WebApi/PublicTestE2E.WebApi.csproj" />
+</Solution>

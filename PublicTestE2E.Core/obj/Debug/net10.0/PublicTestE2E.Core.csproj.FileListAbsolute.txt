@@ -1,0 +1,11 @@
+D:\work\PublicTestE2E\PublicTestE2E.Core\bin\Debug\net10.0\PublicTestE2E.Core.deps.json
+D:\work\PublicTestE2E\PublicTestE2E.Core\bin\Debug\net10.0\PublicTestE2E.Core.dll
+D:\work\PublicTestE2E\PublicTestE2E.Core\bin\Debug\net10.0\PublicTestE2E.Core.pdb
+D:\work\PublicTestE2E\PublicTestE2E.Core\obj\Debug\net10.0\PublicTestE2E.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\work\PublicTestE2E\PublicTestE2E.Core\obj\Debug\net10.0\PublicTestE2E.Core.AssemblyInfoInputs.cache
+D:\work\PublicTestE2E\PublicTestE2E.Core\obj\Debug\net10.0\PublicTestE2E.Core.AssemblyInfo.cs
+D:\work\PublicTestE2E\PublicTestE2E.Core\obj\Debug\net10.0\PublicTestE2E.Core.csproj.CoreCompileInputs.cache
+D:\work\PublicTestE2E\PublicTestE2E.Core\obj\Debug\net10.0\PublicTestE2E.Core.dll
+D:\work\PublicTestE2E\PublicTestE2E.Core\obj\Debug\net10.0\refint\PublicTestE2E.Core.dll
+D:\work\PublicTestE2E\PublicTestE2E.Core\obj\Debug\net10.0\PublicTestE2E.Core.pdb
+D:\work\PublicTestE2E\PublicTestE2E.Core\obj\Debug\net10.0\ref\PublicTestE2E.Core.dll
